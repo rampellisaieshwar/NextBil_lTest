@@ -1,0 +1,91 @@
+text,category
+"Blue Dart courier charges for warehouse delivery",Logistics
+"FedEx international shipping fees",Logistics
+"DHL Express package delivery service",Logistics
+"Freight transport cost for bulk shipment",Logistics
+"UPS ground delivery of client packages",Logistics
+"Courier service for document delivery",Logistics
+"Cargo shipment shipping logistics fee",Logistics
+"Local delivery truck rental and fuel",Logistics
+"Postal services and mailing cost",Logistics
+"Shipping container logistics handling charges",Logistics
+"Air freight logistics services",Logistics
+"Courier dispatch charges",Logistics
+"Customs clearance fees for import shipment",Logistics
+"Sea cargo transport from international supplier",Logistics
+"Last mile logistics delivery charges",Logistics
+"Printer paper and ink cartridges",Office Supplies
+"Office stationery, pens, and notebooks",Office Supplies
+"Ergonomic office chair for employee workspace",Office Supplies
+"Staplers, paperclips, and folders",Office Supplies
+"Whiteboard markers and flip charts",Office Supplies
+"Office desk organizer and storage bins",Office Supplies
+"Desktop monitor stand and keyboard tray",Office Supplies
+"Standing desk conversion kit for office",Office Supplies
+"Printer toner replacement cartridge",Office Supplies
+"Envelopes and bubble wrap packaging materials",Office Supplies
+"Office desk lamp and desk pad",Office Supplies
+"Scissors, adhesive tape, and glue sticks",Office Supplies
+"Post-it notes and legal pads for conference room",Office Supplies
+"Heavy duty shredder for office documents",Office Supplies
+"Filing cabinet drawers and labels",Office Supplies
+"AWS monthly cloud hosting bill",Cloud/Software
+"Google Cloud Platform GCP infrastructure hosting",Cloud/Software
+"Microsoft Azure virtual machine instances",Cloud/Software
+"Slack communication team workspace subscription",Cloud/Software
+"GitHub Enterprise organization license fee",Cloud/Software
+"Zoom video conferencing annual subscription",Cloud/Software
+"Figma design team seat licenses",Cloud/Software
+"Salesforce CRM monthly software subscription",Cloud/Software
+"Jira software cloud project management license",Cloud/Software
+"Heroku dyno hosting and postgres database",Cloud/Software
+"Adobe Creative Cloud license suite",Cloud/Software
+"DigitalOcean droplet cloud servers",Cloud/Software
+"Datadog application monitoring service",Cloud/Software
+"Office 365 monthly software subscription",Cloud/Software
+"Sentry error tracking cloud service",Cloud/Software
+"Electricity bill for corporate office building",Utilities
+"Water and sewage utility charges",Utilities
+"Comcast business internet service monthly payment",Utilities
+"AT&T office telephone line bills",Utilities
+"Gas heating utility bill for warehouse",Utilities
+"Waste management trash pickup fees",Utilities
+"High-speed broadband fiber internet monthly",Utilities
+"Electric power grid supply utility invoice",Utilities
+"Municipal water usage bill",Utilities
+"Corporate office heating gas supply invoice",Utilities
+"Office internet connection monthly charges",Utilities
+"Landline phone connection billing",Utilities
+"Commercial trash disposal and recycling",Utilities
+"Monthly electricity grid distribution cost",Utilities
+"HVAC utility consumption bill",Utilities
+"Uber ride to airport for business conference",Travel
+"Airbnb lodging for team retreat",Travel
+"Delta airlines flight ticket to client meeting",Travel
+"Hotel stay for annual developer conference",Travel
+"Lyft taxi ride to corporate office",Travel
+"Rental car booking for sales trip",Travel
+"Train ticket for business travel commute",Travel
+"Flight ticket for business trip to Europe",Travel
+"Hotel room booking for sales representative",Travel
+"Airport parking fee for business travel",Travel
+"Meal reimbursement during business travel",Travel
+"Public transit pass for corporate seminar",Travel
+"Hotel accommodation for executive board meeting",Travel
+"Cab fare from airport to hotel",Travel
+"Airlines baggage fees for business flight",Travel
+"Raw plastic materials purchase for manufacturing",Inventory
+"Bulk cardboard packaging boxes for products",Inventory
+"Wholesale electronics components import",Inventory
+"Raw steel sheets for factory production",Inventory
+"Bulk fabric rolls for textile inventory",Inventory
+"Warehouse inventory replenishment products",Inventory
+"Finished goods purchase from manufacturer",Inventory
+"Resale merchandise inventory stock",Inventory
+"Packaging boxes and bubble mailers wholesale",Inventory
+"Electronic chips and resistors inventory order",Inventory
+"Copper wire raw material for assembly",Inventory
+"Bulk hardware components, bolts, and screws",Inventory
+"Inventory restocking shipment of wholesale items",Inventory
+"Chemical compounds raw stock for product line",Inventory
+"Raw material wood lumber for furniture stock",Inventory

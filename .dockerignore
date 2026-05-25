@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.git
+.gitignore
+.venv
+venv
+env
+.pytest_cache
+.coverage
+*.joblib
+*.pkl
+models/*.joblib
+models/*.pkl
+README.md
+Dockerfile
+docker-compose.yml
